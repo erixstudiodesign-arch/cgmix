@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Concreto usinado dosado em central para pisos, lajes e obras de pequeno, médio e grande porte. Frota própria e atendimento da GC MIX.">
+<meta name="theme-color" content="#1c3572">
+<meta name="color-scheme" content="light">
+<title>GC MIX | Concreto Usinado e Dosado em Central</title>
+<link rel="icon" href="./imagens/gc-mix-logo.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="./imagens/hero-frames/hero-001.webp?v=3" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--y:#1c3572;--y2:#7ea0e6;--ink:#0b0e13;--muted:#5c6470;--pale:#f1f4f8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;font:16px/1.5 Barlow,Arial,sans-serif;color:var(--ink)}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+button,a{touch-action:manipulation;-webkit-tap-highlight-color:rgba(28,53,114,.16)}
+button{cursor:pointer}
+img{max-width:100%}
+::selection{background:var(--y);color:#fff}
+html{scrollbar-width:thin;scrollbar-color:#c1cbdb #eef1f6}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:#eef1f6}
+::-webkit-scrollbar-thumb{background:#c1cbdb;border:3px solid #eef1f6;border-radius:999px}
+::-webkit-scrollbar-thumb:hover{background:#a6b2c6}
+body{caret-color:var(--y)}
+.skip{position:absolute;left:-9999px;top:0;z-index:99;background:#fff;color:var(--y);padding:10px 16px;font-weight:700}
+.skip:focus{left:0}
+.wrap{max-width:1184px;padding:0 32px;margin:auto}
+.topbar{background:#152a5e;border-bottom:1px solid #0f2049;color:#d5def0;font-size:15px;font-weight:700;letter-spacing:.2px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:44px;max-width:none;padding-inline:32px}
+.topbar a{display:inline-flex;align-items:center;gap:9px}
+.topbar a:hover{color:#fff}
+.topbar a:focus-visible{outline-offset:-2px;border-radius:6px;outline-color:#fff}
+.topbar svg{width:18px;height:18px;flex:none;display:block}
+.topbar-phone{white-space:nowrap;padding:11px 0;font-variant-numeric:tabular-nums;color:#fff}
+.topbar-social{display:flex;align-items:center;gap:2px;margin-right:-10px}
+.topbar-social a{width:44px;height:44px;justify-content:center;border-radius:50%;color:#cfd9ec;transition:background .15s,color .15s}
+.topbar-social a:hover{background:#ffffff1f;color:#fff}
+.topbar-social svg{width:18px;height:18px}
+header{background:white;position:sticky;top:0;z-index:8;border-bottom:1px solid #e3e7ee}
+.head{height:76px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.brand{position:relative;display:inline-flex;align-items:center;gap:9px;font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.brand:after{content:'';position:absolute;inset:-6px -4px}
+.brandlogo{height:44px;width:auto;display:block}
+.head .brandlogo{height:48px}
+nav{display:flex;gap:26px;height:100%;align-items:center}
+nav a{position:relative;font-size:14px;font-weight:600;white-space:nowrap}
+nav a:before{content:'';position:absolute;inset:-14px -6px}
+nav a:hover:after,nav a.active:after{content:'';position:absolute;bottom:-7px;left:0;width:17px;height:3px;background:var(--y)}
+.btn{background:var(--y);color:#fff;border:0;border-radius:3px;display:inline-flex;align-items:center;justify-content:center;gap:17px;font-size:14px;font-weight:700;padding:14px 21px}
+.btn:hover{background:#2a4b92}
+.btn:active{transform:translateY(1px)}
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn .ic{width:16px;height:16px}
+.hero{position:relative;color:white;background:#0b0f16;isolation:isolate;overflow:hidden}
+.heroimg,.herocanvas,.wash,.lit{position:absolute;inset:0;z-index:-2}
+.heroimg{background:url('./imagens/hero-frames/hero-001.webp?v=3') center/cover no-repeat}
+.herocanvas{width:100%;height:100%;display:block;pointer-events:none}
+.wash{z-index:-1;background:linear-gradient(90deg,rgba(8,12,18,.78) 0%,rgba(8,12,18,.55) 45%,rgba(8,12,18,.12) 72%,rgba(10,15,24,0))}
+.lit{z-index:-1;pointer-events:none;background:radial-gradient(58% 82% at 90% 44%,rgba(255,246,230,.09),rgba(255,246,230,0) 72%);-webkit-backdrop-filter:brightness(1.2) saturate(1.06);backdrop-filter:brightness(1.2) saturate(1.06);-webkit-mask-image:linear-gradient(90deg,transparent 34%,rgba(0,0,0,.45) 58%,#000 92%);mask-image:linear-gradient(90deg,transparent 34%,rgba(0,0,0,.45) 58%,#000 92%)}
+@supports not ((backdrop-filter:brightness(1.2)) or (-webkit-backdrop-filter:brightness(1.2))){.wash{background:radial-gradient(60% 85% at 92% 45%,rgba(255,255,255,.24),rgba(255,255,255,0) 70%),linear-gradient(90deg,rgba(8,12,18,.78),rgba(8,12,18,.42) 55%,rgba(10,15,24,.12))}.lit{display:none}}
+.hero .wrap{padding-top:57px;padding-bottom:48px}
+h1,h2,h3,p{margin:0}
+h1,h2,.stat strong,.cat b{font-family:'Barlow Condensed','Arial Narrow',Impact,sans-serif;text-transform:uppercase}
+h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(60px,6.2vw,89px);line-height:.93;letter-spacing:-.02em;margin:23px 0 20px;font-weight:700}
+h1 em{color:var(--y2);font-style:normal}
+.hero p{max-width:455px;color:#dfe6f0;line-height:1.55;font-size:16px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.ghost{color:white;background:transparent;border:1px solid #b9c4d680}
+.ghost:hover{background:#ffffff19}
+.strip{background:var(--y);color:#fff;padding:10px 32px}
+.partners{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1120px;margin:0 auto;min-height:33px;padding-block:12px;list-style:none}
+.partners li{display:flex;align-items:center;gap:6px;font-size:clamp(17px,2vw,27px);line-height:1;letter-spacing:-.02em}
+.partners li:nth-child(3n){font-style:italic}
+.partners li:nth-child(2n){font-family:'Barlow Condensed',Impact,sans-serif;letter-spacing:1px}
+.section{padding:76px 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center}
+.photo{background-color:#dfe4ec;border-radius:3px;display:block}
+img.photo{background-image:none;display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center center;image-rendering:auto;filter:none!important;transform:none!important;-webkit-transform:none!important;backface-visibility:visible;-webkit-backface-visibility:visible}
+.aboutpic{position:relative}
+.aboutpic .photo{aspect-ratio:1.25}
+.badge{position:absolute;bottom:18px;left:18px;background:var(--y);color:#fff;padding:8px 14px;font-size:12px;font-weight:700;letter-spacing:1px}
+h2{font-size:clamp(39px,4.2vw,58px);line-height:1;font-weight:700;letter-spacing:-.8px;margin:18px 0 12px}
+.lead{color:var(--muted);max-width:620px}
+.features{margin-top:22px}
+.feat{display:flex;gap:14px;align-items:center;margin:13px 0}
+.ico{background:#e9eef8;display:grid;place-items:center;width:36px;height:36px;flex:none;color:#1c3572;border-radius:2px}
+.ico .ic{width:18px;height:18px}
+.feat b{font-size:16px}
+.feat small{display:block;color:var(--muted);font-size:14px}
+.stats{background:var(--y);color:#fff;padding:23px 0}
+.statgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{text-align:center;border-right:1px solid #ffffff33;padding:6px 12px}
+.stat:last-child{border:none}
+.stat strong{display:block;font-size:48px;line-height:1}
+.stat span{font-size:14px;font-weight:600}
+.pale{background:var(--pale)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:30px;max-width:980px;margin-left:auto;margin-right:auto}
+.card{display:flex;flex-direction:column;background:white;overflow:hidden;border-radius:3px;transition:box-shadow .2s}
+.card:hover{box-shadow:0 10px 26px #0b0e1314}
+.cat{display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:white;padding:14px 19px;transition:background-color .2s ease,padding-right .2s ease}
+.cat b{font-size:23px;transition:color .2s ease}
+.cat span{color:var(--y2);display:flex;transition:transform .2s ease,color .2s ease}
+.cat .ic{width:18px;height:18px}
+.card .photo{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center center;border-radius:0;filter:none!important;transform:none!important;-webkit-transform:none!important;transition:none!important;box-shadow:none!important;image-rendering:auto}
+.card:hover .photo{filter:none!important;transform:none!important}
+.card:hover .cat{background:#172554;padding-right:16px}
+.card:hover .cat b{color:#fff}
+.card:hover .cat span{transform:translate(2px,-2px);color:#b9d0ff}
+.maphead{background:#fff;border-top:1px solid #e3e7ee;border-bottom:1px solid #e3e7ee;padding-top:26px;padding-bottom:22px}
+.maphead .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 30px;flex-wrap:wrap}
+.maphead h2{font-size:clamp(28px,3.2vw,42px);margin:0}
+.mapnow{margin-top:7px;font-size:13px;font-weight:600;color:var(--muted)}
+.loctabs{display:flex;gap:8px;flex-wrap:wrap}
+.loctabs button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;min-height:46px;padding:8px 15px;border:1px solid #d3dbe8;border-radius:3px;background:#fff;color:var(--ink);cursor:pointer;font:inherit;text-align:left;transition:background .15s,border-color .15s,color .15s}
+.loctabs b{font-size:13px;font-weight:700;line-height:1.1}
+.loctabs span{font-size:11px;font-weight:600;letter-spacing:.4px;line-height:1;color:var(--muted)}
+.loctabs button:hover{border-color:#8fa6cf}
+.loctabs button.on{background:var(--y);border-color:var(--y);color:#fff}
+.loctabs button.on span{color:#c6d5f2}
+.mapwrap{background:var(--pale)}
+.mapwrap iframe{display:block;width:100%;height:clamp(400px,64vh,640px);border:0}
+.contactcols{align-items:start}
+details{border-bottom:1px solid #dfe4ec;padding:17px 0}
+summary{cursor:pointer;font-weight:600;padding-block:10px;margin-block:-10px}
+summary::marker{color:var(--y)}
+summary:hover{color:var(--y)}
+details p{margin-top:10px;color:var(--muted)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:4px;font-size:13px;font-weight:600}
+input,textarea{width:100%;border:1px solid #c9d1dc;border-radius:3px;padding:10px;background:#fff;color:inherit;font-size:16px}
+input:focus-visible,textarea:focus-visible{border-color:var(--y);box-shadow:0 0 0 3px #1c357220}
+.wide{grid-column:1/-1}
+form small{color:var(--muted)}
+form output{display:block;min-height:1.4em;font-size:14px;font-weight:600;color:var(--y)}
+footer{background:#0b0f16;color:white;padding:45px 0 20px}
+.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}
+.footgrid h2{font-family:inherit;text-transform:none;letter-spacing:0;font-size:16px;line-height:1.5;font-weight:700;margin:0 0 2px}
+footer p{color:#c2cad6;max-width:420px;margin:16px 0}
+footer a:not(.brand){display:block;margin-top:0;padding-block:10px}
+footer small{display:block;border-top:1px solid #ffffff33;padding-top:17px;margin-top:30px;color:#d3dae4}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:focus-visible{outline:3px solid #4d76c4;outline-offset:4px}
+.hero :focus-visible{outline-color:#b9cdf7}
+footer :focus-visible{outline-color:#9db9f5}
+main:focus{outline:none}
+@media(max-width:960px){.strip{padding-inline:24px}
+.head{gap:15px}
+nav{gap:14px}
+.wrap{padding-inline:24px}
+.cols{gap:35px}
+.hero .wrap{padding-top:47px}
+.grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){html{scroll-padding-top:112px}
+.strip{padding:18px 16px}
+.head{height:auto;min-height:82px;flex-wrap:wrap;padding-top:8px;gap:5px}
+.brand{font-size:31px}
+.brandlogo{height:34px}
+.head .brandlogo{height:37px}
+.head .btn{padding:10px 12px;font-size:12px;min-height:44px}
+nav{order:3;flex:0 0 100%;overflow:auto;gap:14px;height:44px}
+nav a{font-size:12px}
+.wrap{padding-inline:16px}
+.topbar{font-size:13.5px}
+.topbar .wrap{min-height:42px;gap:12px;padding-inline:16px}
+.topbar-phone svg{width:17px;height:17px}
+.topbar-phone{padding:12px 0}
+.topbar-social{margin-right:-7px}
+.topbar-social a{width:44px;height:44px}
+.topbar-social svg{width:17px;height:17px}
+.hero p{max-width:400px}
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-block:12px}
+.partners li{justify-content:center;min-width:0}
+.cols{grid-template-columns:1fr;gap:30px}
+.section{padding:42px 0}
+.aboutpic .photo{aspect-ratio:1.9}
+.statgrid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}
+.stat:nth-child(2){border:none}
+.stat strong{font-size:38px}
+.grid{grid-template-columns:1fr;gap:18px;max-width:640px}
+.card .photo{aspect-ratio:16/10}
+.footgrid{grid-template-columns:1fr 1fr}
+.footgrid>div:first-child{grid-column:1/-1}
+.hero p{font-size:15px}
+.btn{padding:13px 15px}
+.actions{gap:8px}
+}
+@media(max-width:480px){form{grid-template-columns:1fr}
+}
+@media(max-width:600px){.partners{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
+@media(max-width:384px){.stat strong{font-size:28px}
+}
+@media(max-width:340px){nav{gap:4px}
+nav a{font-size:11px;letter-spacing:-.1px}
+nav a:before{inset:-14px -4px}
+}
+.wpp-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:120;color:#fff;background:#25D366;text-decoration:none;box-shadow:0 10px 24px rgba(37,211,102,.35),0 4px 10px rgba(0,0,0,.18);transition:transform .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:transparent;isolation:isolate}
+.wpp-float svg{width:30px;height:30px;fill:currentColor;display:block;position:relative;z-index:1}
+.wpp-float::before,.wpp-float::after{content:'';position:absolute;inset:0;border-radius:50%;background:#25D366;z-index:-1;pointer-events:none;animation:wpp-pulse 2s ease-out infinite}
+.wpp-float::after{animation-delay:.7s}
+@media(hover:hover) and (pointer:fine){.wpp-float:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(37,211,102,.4),0 6px 14px rgba(0,0,0,.2)}}
+.wpp-float:active{transform:scale(.96)}
+.wpp-float:focus-visible{outline:3px solid rgba(37,211,102,.45);outline-offset:4px}
+@keyframes wpp-pulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.9);opacity:0}}
+@media(max-width:640px){.wpp-float{right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px}.wpp-float svg{width:28px;height:28px}}
+.reveal-ready .reveal{opacity:0;transform:translateY(24px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+.reveal-ready .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+*{transition:none!important}
+.wpp-float::before,.wpp-float::after{animation:none;display:none}
+.reveal-ready .reveal,.reveal-ready .reveal.in{opacity:1!important;transform:none!important;transition:none!important}
+}
+.hero .wash{pointer-events:none}
+@media(max-width:760px){.dig-track .hero{padding-top:clamp(170px,49vw,265px);background:#0b0f16}
+.hero .heroimg,.hero .herocanvas{left:0;top:0;width:100%;height:clamp(170px,49vw,265px);right:auto;bottom:auto;background-position:center}
+.hero .wash{background:rgba(8,12,18,.32);top:0;bottom:auto;height:clamp(170px,49vw,265px)}
+.hero .lit{top:0;bottom:auto;height:clamp(170px,49vw,265px);-webkit-backdrop-filter:brightness(1.16) saturate(1.05);backdrop-filter:brightness(1.16) saturate(1.05);-webkit-mask-image:linear-gradient(90deg,transparent 28%,rgba(0,0,0,.6) 55%,#000 90%);mask-image:linear-gradient(90deg,transparent 28%,rgba(0,0,0,.6) 55%,#000 90%)}
+.hero .wrap{padding-top:18px}
+.hero h1{font-size:clamp(38px,10vw,64px);margin-block:14px}
+.hero .actions{margin-top:18px}
+.maphead{padding-top:20px;padding-bottom:16px}
+.maphead .wrap{align-items:flex-start}
+.loctabs{width:100%;gap:7px}
+.mapwrap iframe{height:clamp(320px,56vh,460px)}
+}
+@media(max-height:540px){.dig-track .hero{position:relative;top:auto}}
+@media(prefers-reduced-motion:reduce){.heroimg{background-image:url('./imagens/hero-poster.webp?v=3')}
+}
+</style>
+<noscript><style>.heroimg{background-image:url('./imagens/hero-poster.webp?v=3')!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+
+<symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14m-4-4 4 4-4 4M20 16H6m4 4-4-4 4-4"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></symbol>
+</svg>
+<div class="topbar">
+<div class="wrap">
+<a class="topbar-phone" href="tel:08000831200" aria-label="Ligue para 0800 083 1200">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+<span>0800 083 1200</span>
+</a>
+<div class="topbar-social">
+<a href="https://www.instagram.com/gcmixconcreto/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da GC MIX">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+</a>
+<a href="https://www.facebook.com/profile.php?id=61555905650836&amp;sk=photos" target="_blank" rel="noopener noreferrer" aria-label="Facebook da GC MIX">
+<svg viewBox="0 0 320 512" fill="currentColor" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+</a>
+</div>
+</div>
+</div>
+<header>
+<div class="wrap head">
+<a class="brand" href="#inicio"><img class="brandlogo" src="./imagens/gc-mix-logo.webp?v=2" alt="GC MIX" width="417" height="176"></a>
+<nav aria-label="Navegação principal">
+<a class="active" href="#inicio" aria-current="location">Início</a>
+<a href="#sobre">Sobre nós</a>
+<a href="#categorias">Concreto</a>
+<a href="#localizacoes">Localizações</a>
+<a href="#contato">Contato</a>
+</nav>
+<a class="btn" href="#formulario">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ne"/></svg></a>
+</div>
+</header>
+<main id="conteudo" tabindex="-1">
+<div class="dig-track">
+<section id="inicio" class="hero">
+<div class="heroimg"></div>
+<canvas class="herocanvas" aria-hidden="true"></canvas>
+<div class="wash"></div>
+<div class="lit" aria-hidden="true"></div>
+<div class="wrap">
+<h1>Concreto <br>usinado para <br><em>cada obra.</em></h1>
+<p>Dosado em central, com frota própria e entrega programada para pisos, lajes, fundações e grandes obras. A GC MIX atende obras de pequeno, médio e grande porte.</p>
+<div class="actions">
+<a class="btn" href="#formulario">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ne"/></svg></a>
+<a class="btn ghost" href="#sobre">Conheça a GC MIX <svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></a>
+</div>
+</div>
+</section>
+</div>
+<div class="strip reveal">
+<ul class="partners" aria-label="Aplicações do concreto">
+<li>Pisos</li>
+<li>Lajes</li>
+<li>Fundações</li>
+<li>Grandes obras</li>
+</ul>
+</div>
+<section class="section reveal" id="sobre">
+<div class="wrap cols">
+<div class="aboutpic">
+<img class="photo" src="./imagens/opt/sobre-1024.jpg" srcset="./imagens/opt/sobre-640.jpg 640w, ./imagens/opt/sobre-1024.jpg 1024w" sizes="(max-width:760px) 92vw, 526px" alt="Imagem institucional da GC MIX" width="1024" height="825" loading="lazy" decoding="async">
+<span class="badge">FROTA PRÓPRIA</span>
+</div>
+<div>
+<h2>Construir soluções com qualidade, eficiência e compromisso.</h2>
+<p class="lead">Fornecer brita, concreto usinado e soluções integradas para a construção civil, superando expectativas por meio da qualidade, de custos competitivos e do compromisso com o crescimento sustentável e a preservação do meio ambiente.</p>
+<div class="features">
+<div class="feat"><span class="ico" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span><div><b>Dosagem em central</b><small>O concreto é dosado em central antes de seguir para a obra.</small></div></div>
+<div class="feat"><span class="ico" aria-hidden="true"><svg class="ic"><use href="#i-swap"/></svg></span><div><b>Frota própria</b><small>A entrega é feita pela frota da GC MIX, conforme a programação.</small></div></div>
+<div class="feat"><span class="ico" aria-hidden="true"><svg class="ic"><use href="#i-plus"/></svg></span><div><b>Todos os portes</b><small>Atendemos obras pequenas, médias e grandes, como pisos e lajes.</small></div></div>
+</div>
+</div>
+</div>
+</section>
+<div class="stats reveal">
+<div class="wrap statgrid" id="stats">
+<div class="stat"><strong>Central</strong><span>Dosagem controlada</span></div>
+<div class="stat"><strong>Própria</strong><span>Frota da GC MIX</span></div>
+<div class="stat"><strong>Pisos</strong><span>Lajes e fundações</span></div>
+<div class="stat"><strong>Obras</strong><span>Do pequeno ao grande porte</span></div>
+</div>
+</div>
+<section class="section pale reveal" id="categorias">
+<div class="wrap">
+<h2>Concreto para cada etapa da obra</h2>
+<p class="lead">Selecione a aplicação e solicite um orçamento com a equipe da GC MIX.</p>
+<div class="grid" id="cats">
+<a class="card" href="#formulario" data-cat="Pisos" aria-label="Solicitar orçamento: Pisos">
+<img class="photo" src="./imagens/opt/pisos-1024.jpg" srcset="./imagens/opt/pisos-640.jpg 640w, ./imagens/opt/pisos-1024.jpg 1024w" sizes="(max-width:760px) 92vw, 460px" alt="Piso de concreto usinado da GC MIX" loading="lazy" decoding="async" width="1024" height="640" draggable="false">
+<div class="cat"><b>Pisos</b><span aria-hidden="true"><svg class="ic"><use href="#i-ne"/></svg></span></div>
+</a>
+<a class="card" href="#formulario" data-cat="Lajes" aria-label="Solicitar orçamento: Lajes">
+<img class="photo" src="./imagens/opt/lajes-1024.jpg" srcset="./imagens/opt/lajes-640.jpg 640w, ./imagens/opt/lajes-1024.jpg 1024w" sizes="(max-width:760px) 92vw, 460px" alt="Equipe finalizando laje de concreto usinado" loading="lazy" decoding="async" width="1024" height="640" draggable="false">
+<div class="cat"><b>Lajes</b><span aria-hidden="true"><svg class="ic"><use href="#i-ne"/></svg></span></div>
+</a>
+<a class="card" href="#formulario" data-cat="Fundações" aria-label="Solicitar orçamento: Fundações">
+<img class="photo" src="./imagens/opt/fundacoes-1024.jpg" srcset="./imagens/opt/fundacoes-640.jpg 640w, ./imagens/opt/fundacoes-1024.jpg 1024w" sizes="(max-width:760px) 92vw, 460px" alt="Concretagem de fundação com concreto usinado" loading="lazy" decoding="async" width="1024" height="640" draggable="false">
+<div class="cat"><b>Fundações</b><span aria-hidden="true"><svg class="ic"><use href="#i-ne"/></svg></span></div>
+</a>
+<a class="card" href="#formulario" data-cat="Grandes obras" aria-label="Solicitar orçamento: Grandes obras">
+<img class="photo" src="./imagens/opt/grandes-obras-1024.jpg" srcset="./imagens/opt/grandes-obras-640.jpg 640w, ./imagens/opt/grandes-obras-1024.jpg 1024w" sizes="(max-width:760px) 92vw, 460px" alt="Concretagem em obra de grande porte" loading="lazy" decoding="async" width="1024" height="640" draggable="false">
+<div class="cat"><b>Grandes obras</b><span aria-hidden="true"><svg class="ic"><use href="#i-ne"/></svg></span></div>
+</a>
+</div>
+</div>
+</section>
+<section class="mapsec reveal" id="localizacoes" aria-labelledby="mapTitle">
+<div class="maphead">
+<div class="wrap">
+<div>
+<h2 id="mapTitle">Nossas localidades</h2>
+<p class="mapnow" id="mapNow" aria-live="polite">Matriz - São José do Egito - PE</p>
+</div>
+<div class="loctabs" role="group" aria-label="Escolha a localidade mostrada no mapa">
+<button class="on" type="button" data-local="0" aria-pressed="true"><b>São José do Egito</b> <span>Matriz - PE</span></button>
+<button type="button" data-local="1" aria-pressed="false"><b>Patos</b> <span>PB</span></button>
+<button type="button" data-local="2" aria-pressed="false"><b>Monteiro</b> <span>PB</span></button>
+<button type="button" data-local="3" aria-pressed="false"><b>Santa Luzia</b> <span>PB</span></button>
+<button type="button" data-local="4" aria-pressed="false"><b>Caicó</b> <span>RN</span></button>
+</div>
+</div>
+</div>
+<div class="mapwrap">
+<iframe id="mapa" title="Mapa da matriz da GC MIX em São José do Egito, PE" src="https://www.google.com/maps?q=-7.491139642567747%2C-37.29818512883606&z=17&hl=pt-BR&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</div>
+</section>
+<section class="section reveal" id="contato">
+<div class="wrap cols contactcols">
+<div>
+<h2>Respostas para suas perguntas</h2>
+<div id="faq">
+<details><summary>Como solicitar concreto usinado?</summary><p>Informe a aplicação, o volume aproximado, o endereço da obra e a data prevista para a entrega. A equipe da GC MIX retorna com as condições.</p></details>
+<details><summary>Qual é o prazo de entrega?</summary><p>O prazo depende do volume e da programação da frota. Envie sua solicitação com antecedência para confirmarmos a data.</p></details>
+<details><summary>A GC MIX atende obras de qualquer porte?</summary><p>Sim. Atendemos obras de pequeno, médio e grande porte, como pisos e lajes.</p></details>
+<details><summary>O concreto é dosado em central?</summary><p>Sim. O concreto usinado é dosado em central e transportado pela frota própria da GC MIX.</p></details>
+</div>
+</div>
+<div id="formulario">
+<h2>Envie sua mensagem</h2>
+<form>
+<label>Seu nome *<input required name="name" autocomplete="name"></label>
+<label>Seu e-mail *<input required type="email" name="email" autocomplete="email"></label>
+<label>Telefone<input type="tel" name="phone" autocomplete="tel"></label>
+<label>Assunto<input name="subject" id="subject"></label>
+<label class="wide">Conte um pouco sobre sua obra *<textarea rows="4" name="message" required></textarea></label>
+<small class="wide">Nesta demonstração, você pode salvar o pedido. Os dados não são enviados à GC MIX.</small>
+<button class="btn wide" type="submit">Salvar solicitação <svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></button>
+<output class="wide" aria-live="polite"></output>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="reveal">
+<div class="wrap">
+<div class="footgrid">
+<div>
+<a class="brand" href="#inicio"><img class="brandlogo" src="./imagens/gc-mix-logo-footer.webp?v=1" alt="GC MIX" width="417" height="176"></a>
+<p>Concreto usinado dosado em central para pisos, lajes e obras de todos os portes.</p>
+</div>
+<div>
+<h2>Links rápidos</h2>
+<a href="#sobre">Sobre nós</a>
+<a href="#categorias">Concreto</a>
+<a href="#localizacoes">Localizações</a>
+</div>
+<div>
+<h2>Contato</h2>
+<a href="tel:08000831200">0800 083 1200 <svg class="ic" aria-hidden="true"><use href="#i-ne"/></svg></a>
+<a href="https://www.instagram.com/gcmixconcreto/" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="https://www.facebook.com/profile.php?id=61555905650836" target="_blank" rel="noopener noreferrer">Facebook</a>
+<p>Matriz: São José do Egito - PE</p>
+</div>
+</div>
+<small>© 2026 GC MIX. Todos os direitos reservados.</small>
+</div>
+</footer>
+<a class="wpp-float" href="https://wa.me/558000831200" target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp: 0800 083 1200" title="WhatsApp: 0800 083 1200">
+<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892a11.89 11.89 0 0 0 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+<script>
+const $=s=>document.querySelector(s);
+
+$('#cats').onclick=e=>{const c=e.target.closest('[data-cat]');if(!c)return;$('#subject').value='Orçamento: '+c.dataset.cat};
+
+const locais=[
+ ['Matriz - São José do Egito - PE','-7.491139642567747,-37.29818512883606'],
+ ['Patos - PB','Patos - PB, Brasil'],
+ ['Monteiro - PB','Monteiro - PB, Brasil'],
+ ['Santa Luzia - PB','Santa Luzia - PB, Brasil'],
+ ['Caicó - RN','Caicó - RN, Brasil']
+];
+const mapa=$('#mapa'),mapNow=$('#mapNow'),locBtns=[...document.querySelectorAll('.loctabs button')];
+locBtns.forEach((b,i)=>b.addEventListener('click',()=>{
+ const [nome,consulta]=locais[i];
+ mapa.src='https://www.google.com/maps?q='+encodeURIComponent(consulta)+'&z=13&hl=pt-BR&output=embed';
+ mapa.title='Mapa da GC MIX — '+nome;
+ mapNow.textContent=nome;
+ locBtns.forEach((x,n)=>{const on=n===i;x.classList.toggle('on',on);x.setAttribute('aria-pressed',String(on))});
+}));
+
+document.querySelectorAll('a[href="#inicio"]').forEach(a=>a.addEventListener('click',e=>{
+ e.preventDefault();
+ window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+ history.pushState(null,'','#inicio');
+}));
+
+const navs=[...document.querySelectorAll('nav a')];
+const obs=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;navs.forEach(a=>{const on=a.hash==='#'+en.target.id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}),{rootMargin:'-10% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>obs.observe(s));
+
+const revealTargets=[...document.querySelectorAll('.reveal')];
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+if(revealTargets.length){
+ if(reduceMotion.matches||!('IntersectionObserver' in window)){
+  revealTargets.forEach(el=>el.classList.add('in'));
+ }else{
+  document.documentElement.classList.add('reveal-ready');
+  const revObs=new IntersectionObserver((entries,o)=>{
+   entries.forEach(en=>{
+    if(!en.isIntersecting) return;
+    en.target.classList.add('in');
+    o.unobserve(en.target);
+   });
+  },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  revealTargets.forEach(el=>revObs.observe(el));
+ }
+}
+
+$('form').onsubmit=e=>{
+ e.preventDefault();
+ const d=new FormData(e.target),txt=['SOLICITAÇÃO DE ORÇAMENTO — GC MIX','Nome: '+d.get('name'),'E-mail: '+d.get('email'),'Telefone: '+d.get('phone'),'Assunto: '+d.get('subject'),'Obra: '+d.get('message')].join('\n');
+ const url=URL.createObjectURL(new Blob([txt],{type:'text/plain;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='solicitacao-gc-mix.txt';document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),3000);
+ $('output').textContent='Solicitação preparada para download. Nenhuma mensagem foi enviada.';
+};
+
+const motion=matchMedia('(prefers-reduced-motion: reduce)'),heroimg=$('.heroimg'),heroCanvas=$('.herocanvas'),heroSec=$('#inicio');
+const hCtx=heroCanvas&&heroCanvas.getContext?heroCanvas.getContext('2d'):null;
+const SEQ_N=95,SEQ_DIR='./imagens/hero-frames/'+(innerWidth<=760?'mobile/':''),SEQ_LEAD=16,SEQ_MS=33;
+const seqSrc=i=>SEQ_DIR+'hero-'+String(i+1).padStart(3,'0')+'.webp?v=3';
+const seqCache=new Map();
+const frame=i=>{if(seqCache.has(i))return seqCache.get(i);const img=new Image();img.decoding='async';img.src=seqSrc(i);seqCache.set(i,img);return img};
+const ready=img=>new Promise(r=>{if(img.complete)return r(img.naturalWidth>0);img.onload=()=>r(true);img.onerror=()=>r(false)});
+const conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
+const econ=!!(conn&&(conn.saveData||/(^|-)2g$/.test(conn.effectiveType||'')));
+let seqIndex=-1,seqTimer=0,seqRaf=0,seqOn=false,seqPlayed=false,seqStarted=false;
+function drawCover(img){
+ if(!hCtx||!heroCanvas||!img||!img.naturalWidth)return false;
+ const cw=heroCanvas.clientWidth||heroimg.clientWidth,ch=heroCanvas.clientHeight||heroimg.clientHeight;
+ if(!cw||!ch)return false;
+ const dpr=Math.min(window.devicePixelRatio||1,2);
+ const tw=Math.round(cw*dpr),th=Math.round(ch*dpr);
+ if(heroCanvas.width!==tw||heroCanvas.height!==th){heroCanvas.width=tw;heroCanvas.height=th}
+ const iw=img.naturalWidth,ih=img.naturalHeight;
+ const scale=Math.max(tw/iw,th/ih);
+ const dw=iw*scale,dh=ih*scale;
+ hCtx.drawImage(img,(tw-dw)/2,(th-dh)/2,dw,dh);
+ return true;
+}
+function seqShow(i){
+ i=Math.max(0,Math.min(SEQ_N-1,i));
+ if(i===seqIndex)return;
+ const img=frame(i);
+ if(!img.complete||!img.naturalWidth)return;
+ if(drawCover(img)||!hCtx){
+  seqIndex=i;
+  if(!hCtx)heroimg.style.backgroundImage="url('"+seqSrc(i)+"')";
+ }
+}
+function stopSeq(){seqOn=false;clearTimeout(seqTimer);cancelAnimationFrame(seqRaf)}
+function playSeq(){
+ stopSeq();seqOn=true;seqIndex=-1;
+ let i=0,last=0;
+ const step=now=>{
+  if(!seqOn)return;
+  const img=frame(i);
+  for(let k=1;k<=SEQ_LEAD;k++)if(i+k<SEQ_N)frame(i+k);
+  if(img.complete){
+   if(img.naturalWidth&&(now-last>=SEQ_MS||last===0)){
+    seqShow(i);
+    last=now;
+    if(i>=SEQ_N-1){seqOn=false;return}
+    i++;
+   }else if(!img.naturalWidth){
+    if(i>=SEQ_N-1){seqOn=false;return}
+    i++;
+   }
+  }
+  seqRaf=requestAnimationFrame(step);
+ };
+ seqRaf=requestAnimationFrame(step);
+}
+function startSeq(){
+ if(seqStarted||seqPlayed||motion.matches||econ||document.hidden)return;
+ seqStarted=true;
+ const lead=[];for(let k=0;k<SEQ_LEAD;k++)lead.push(frame(k));
+ Promise.race([Promise.all(lead.map(ready)),new Promise(r=>setTimeout(r,2500))]).then(()=>{
+  if(seqPlayed||motion.matches||document.hidden)return;
+  seqPlayed=true;playSeq();
+ });
+}
+window.addEventListener('resize',()=>{if(seqIndex>=0&&hCtx)drawCover(frame(seqIndex))},{passive:true});
+if(heroSec&&'IntersectionObserver' in window){
+ const hObs=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;hObs.disconnect();startSeq()}),{rootMargin:'0px 0px -10% 0px'});
+ hObs.observe(heroSec);
+}else{startSeq()}
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden){stopSeq();if(!seqPlayed)seqStarted=false}
+ else startSeq();
+});
+motion.addEventListener('change',e=>{if(e.matches){stopSeq();if(heroCanvas)heroCanvas.style.display='none';heroimg.style.backgroundImage=''}});
+</script>
+</body>
+</html>
