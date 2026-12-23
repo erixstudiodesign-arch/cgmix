@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#1c3572">
 <meta name="color-scheme" content="light">
 <title>GC MIX | Concreto Usinado e Dosado em Central</title>
-<link rel="icon" href="./imagens/gc-mix-logo.webp" type="image/webp">
+<link rel="icon" href="./imagens/Logotipo%20GC%20Mix%20%26%20Pedreira%20Cordeiro.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="./imagens/hero-poster.webp" fetchpriority="high">
@@ -42,27 +42,38 @@ body{caret-color:var(--y)}
 .skip{position:absolute;left:-9999px;top:0;z-index:99;background:#fff;color:var(--y);padding:10px 16px;font-weight:700}
 .skip:focus{left:0}
 .wrap{max-width:1184px;padding:0 32px;margin:auto}
-.topbar{background:var(--navy-dark);border-bottom:1px solid var(--navy-deep);color:var(--text-on-dark);font-size:0.9375rem;font-weight:700;letter-spacing:.2px}
+.topbar{background:#ffffff;border-bottom:1px solid var(--border);color:var(--y);font-size:0.9375rem;font-weight:700;letter-spacing:.2px}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:44px;max-width:none;padding-inline:32px}
 .topbar a{display:inline-flex;align-items:center;gap:9px}
-.topbar a:hover{color:#fff}
-.topbar a:focus-visible{outline-offset:-2px;border-radius:6px;outline-color:#fff}
+.topbar a:hover{color:var(--y-hover)}
+.topbar a:focus-visible{outline-offset:-2px;border-radius:6px;outline-color:var(--focus)}
 .topbar svg{width:18px;height:18px;flex:none;display:block}
-.topbar-phone{white-space:nowrap;padding:11px 0;font-variant-numeric:tabular-nums;color:#fff}
+.topbar-phone{white-space:nowrap;padding:11px 0;font-variant-numeric:tabular-nums;color:var(--y)}
 .topbar-social{display:flex;align-items:center;gap:2px;margin-right:-10px}
-.topbar-social a{width:44px;height:44px;justify-content:center;border-radius:50%;color:var(--social-on-dark);transition:background .15s,color .15s}
-.topbar-social a:hover{background:#ffffff1f;color:#fff}
+.topbar-social a{width:44px;height:44px;justify-content:center;border-radius:50%;color:var(--y);transition:background .15s,color .15s}
+.topbar-social a:hover{background:rgba(28,53,114,.08);color:var(--y-hover)}
 .topbar-social svg{width:18px;height:18px}
-header{background:white;position:sticky;top:0;z-index:8;border-bottom:1px solid var(--border)}
+header{background:var(--y);position:sticky;top:0;z-index:8;border-bottom:1px solid rgba(255,255,255,.15);color:#fff}
 .head{height:76px;display:flex;align-items:center;justify-content:space-between;gap:30px}
 .brand{position:relative;display:inline-flex;align-items:center;gap:9px;font-size:2.5rem;font-weight:800;letter-spacing:-.04em;line-height:1}
 .brand:after{content:'';position:absolute;inset:-6px -4px}
-.brandlogo{height:44px;width:auto;display:block}
-.head .brandlogo{height:48px}
+.brandlogo{height:50px;width:auto;display:block}
+.head .brandlogo{height:54px}
 nav{display:flex;gap:26px;height:100%;align-items:center}
-nav a{position:relative;font-size:0.875rem;font-weight:600;white-space:nowrap}
+nav a{position:relative;font-size:0.875rem;font-weight:600;white-space:nowrap;color:#fff}
 nav a:before{content:'';position:absolute;inset:-14px -6px}
-nav a:hover:after,nav a.active:after{content:'';position:absolute;bottom:-7px;left:0;width:17px;height:3px;background:var(--y)}
+nav a:hover:after,nav a.active:after{content:'';position:absolute;bottom:-7px;left:0;width:17px;height:3px;background:#fff}
+.nav-cta-mobile{display:none}
+.menu-toggle{display:none;width:44px;height:44px;border:0;background:transparent;color:#fff;padding:10px;cursor:pointer;border-radius:6px;flex:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;margin-left:auto}
+.menu-toggle span{display:block;width:22px;height:2px;background:currentColor;border-radius:2px;transition:transform .2s ease,opacity .2s ease}
+.menu-toggle:hover{background:rgba(255,255,255,.12)}
+.menu-toggle:focus-visible{outline-color:#fff}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.head .btn{background:#fff;color:var(--y)}
+.head .btn:hover{background:#edf2fb;color:var(--y-hover)}
+.head .btn:focus-visible,.head nav a:focus-visible,.head .brand:focus-visible{outline-color:#fff}
 .btn{background:var(--y);color:#fff;border:0;border-radius:3px;display:inline-flex;align-items:center;justify-content:center;gap:17px;font-size:0.875rem;font-weight:700;padding:14px 21px}
 .btn:hover{background:var(--y-hover)}
 .btn:active{transform:translateY(1px)}
@@ -70,9 +81,9 @@ nav a:hover:after,nav a.active:after{content:'';position:absolute;bottom:-7px;le
 .btn .ic{width:16px;height:16px}
 .hero{position:relative;color:white;background:#0b0f16;isolation:isolate;overflow:hidden}
 .heroimg,.herocanvas,.wash{position:absolute;inset:0;z-index:-2}
-.heroimg{background:url('./imagens/hero-poster.webp') center/cover no-repeat}
-.herocanvas{width:100%;height:100%;display:block;pointer-events:none;object-fit:cover}
-.wash{z-index:-1;background:linear-gradient(90deg,rgba(8,12,18,.78) 0%,rgba(8,12,18,.55) 45%,rgba(8,12,18,.12) 72%,rgba(10,15,24,0))}
+.heroimg{background:url('./imagens/hero-poster.webp') center/cover no-repeat;filter:saturate(1.06) contrast(1.04)}
+.herocanvas{width:100%;height:100%;display:block;pointer-events:none;object-fit:cover;filter:saturate(1.06) contrast(1.04)}
+.wash{z-index:-1;background:linear-gradient(90deg,rgba(8,12,18,.56) 0%,rgba(8,12,18,.34) 42%,rgba(8,12,18,.06) 72%,rgba(10,15,24,0))}
 .hero .wrap{padding-top:57px;padding-bottom:48px}
 h1,h2,h3,p{margin:0}
 h1,h2,.stat strong,.cat b{font-family:'Barlow Condensed','Arial Narrow',Impact,sans-serif;text-transform:uppercase}
@@ -116,7 +127,7 @@ h2{font-size:clamp(2.4375rem,4.2vw,3.625rem);line-height:1;font-weight:700;lette
 .cat span{color:var(--y2);display:flex;transition:transform .2s ease,color .2s ease}
 .cat .ic{width:18px;height:18px}
 .card .photo{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center center;border-radius:0;box-shadow:none!important;image-rendering:auto}
-.card:hover .cat{background:var(--navy-hover)}
+.card:hover .cat{background:#16306a}
 .card:hover .cat b{color:#fff}
 .card:hover .cat span{transform:translate(5px,-2px);color:var(--accent-soft)}
 .maphead{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding-top:26px;padding-bottom:22px}
@@ -149,7 +160,7 @@ input:focus-visible,textarea:focus-visible{border-color:var(--y);box-shadow:0 0 
 form small{color:var(--muted)}
 form output{display:block;min-height:1.4em;font-size:0.875rem;font-weight:600;color:var(--y)}
 form .err{font-size:0.8125rem;font-weight:600;color:var(--err);margin-top:2px}
-footer{background:#0b0f16;color:white;padding:45px 0 20px}
+footer{background:var(--y);color:white;padding:45px 0 20px}
 .footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}
 .footgrid h2{font-family:inherit;text-transform:none;letter-spacing:0;font-size:1rem;line-height:1.5;font-weight:700;margin:0 0 2px}
 footer p{color:var(--text-on-dark-muted);max-width:420px;margin:16px 0}
@@ -170,19 +181,23 @@ nav{gap:14px}
 }
 @media(max-width:760px){html{scroll-padding-top:112px}
 .strip{padding:18px 16px}
-.head{height:auto;min-height:0;flex-wrap:wrap;padding-top:6px;gap:4px}
+.head{height:auto;min-height:64px;flex-wrap:wrap;padding:10px 0;gap:10px;position:relative}
 .brand{font-size:1.9375rem}
-.brandlogo{height:34px}
-.head .brandlogo{height:37px}
-.head .btn{padding:10px 14px;font-size:0.8125rem;min-height:44px}
-nav{order:3;flex:0 0 100%;overflow-x:auto;overflow-y:hidden;gap:4px;height:44px;padding:0 2px;justify-content:space-between;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-nav::-webkit-scrollbar{display:none}
-nav a{font-size:0.75rem;letter-spacing:-.1px;display:flex;align-items:center;height:100%;padding:0 4px;border-radius:3px}
-nav a:before{inset:0}
-nav a.active{background:var(--y);color:#fff}
+.brandlogo{height:39px}
+.head .brandlogo{height:42px}
+.head .btn{display:none}
+.menu-toggle{display:inline-flex;order:2;margin-left:auto}
+nav{display:none;order:3;flex:0 0 100%;flex-direction:column;align-items:stretch;gap:0;height:auto;padding:8px 0 4px;border-top:1px solid rgba(255,255,255,.2);overflow:visible;background:transparent}
+.head.menu-open nav{display:flex}
+nav a{font-size:0.9375rem;letter-spacing:0;display:flex;align-items:center;height:auto;padding:12px 4px;border-radius:4px;color:#fff}
+nav a:before{display:none}
+nav a:hover{background:rgba(255,255,255,.1)}
+nav a.active{background:rgba(255,255,255,.16);color:#fff}
 nav a.active:after{content:none}
 nav a:focus-visible{outline-offset:-3px}
 nav a.active:focus-visible{outline-color:#fff}
+nav a.nav-cta-mobile{display:flex;margin-top:8px;background:#fff;color:var(--y);font-weight:700;justify-content:center;border-radius:4px;padding:12px 14px}
+nav a.nav-cta-mobile:hover{background:#edf2fb;color:var(--y-hover)}
 .wrap{padding-inline:16px}
 .topbar{font-size:0.84375rem}
 .topbar .wrap{min-height:42px;gap:12px;padding-inline:16px}
@@ -213,9 +228,8 @@ nav a.active:focus-visible{outline-color:#fff}
 @media(max-width:600px){.partners{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
 @media(max-width:384px){.stat strong{font-size:1.75rem}
 }
-@media(max-width:340px){nav{gap:4px}
-nav a{font-size:0.6875rem;letter-spacing:-.1px;padding:0 3px}
-nav a:before{inset:0}
+@media(max-width:340px){
+.head .brandlogo{height:42px}
 }
 .wpp-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:120;color:#fff;background:var(--wpp);text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.22),0 4px 10px rgba(0,0,0,.14);transition:transform .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:transparent;isolation:isolate}
 .wpp-float svg{width:30px;height:30px;fill:currentColor;display:block;position:relative;z-index:1}
@@ -234,9 +248,9 @@ nav a:before{inset:0}
 .reveal-ready .reveal,.reveal-ready .reveal.in{opacity:1!important;transform:none!important;transition:none!important}
 }
 .hero .wash{pointer-events:none}
-@media(max-width:760px){.dig-track .hero{padding-top:calc(clamp(196px,58vw,280px)*0.9 - 36.8px);background:var(--ink-dark)}
-.hero .heroimg,.hero .herocanvas{left:0;top:0;width:calc(100% + 3%);height:clamp(196px,58vw,280px);right:auto;bottom:auto}
-.hero .wash{background:linear-gradient(180deg,rgba(11,15,22,.18) 0%,rgba(11,15,22,0) 34%,rgba(11,15,22,.55) 68%,rgba(11,15,22,.94) 88%,#0b0f16 100%);top:0;bottom:auto;height:clamp(196px,58vw,280px)}
+@media(max-width:760px){.dig-track .hero{padding-top:calc(clamp(196px,58vw,280px)*0.8 - 36.8px);background:var(--ink-dark)}
+.hero .heroimg,.hero .herocanvas{left:0;top:calc(clamp(196px,58vw,280px)*-0.1);width:calc(100% + 3%);height:clamp(196px,58vw,280px);right:auto;bottom:auto;transform:scale(1.05);transform-origin:50% 100%}
+.hero .wash{background:linear-gradient(180deg,rgba(11,15,22,.06) 0%,rgba(11,15,22,0) 30%,rgba(11,15,22,.42) 68%,rgba(11,15,22,.90) 88%,#0b0f16 100%);top:calc(clamp(196px,58vw,280px)*-0.1);bottom:auto;height:clamp(196px,58vw,280px)}
 .hero .wrap{padding-top:8px}
 .hero h1{font-size:clamp(2.375rem,10vw,4rem);margin-block:14px}
 .hero .actions{margin-top:18px}
@@ -277,13 +291,17 @@ nav a:before{inset:0}
 </div>
 <header>
 <div class="wrap head">
-<a class="brand" href="#inicio"><img class="brandlogo" src="./imagens/gc-mix-logo.webp?v=2" alt="GC MIX" width="417" height="176"></a>
-<nav aria-label="Navegação principal">
+<a class="brand" href="#inicio"><img class="brandlogo" src="./imagens/Logotipo%20GC%20Mix%20%26%20Pedreira%20Cordeiro.png" alt="GC MIX" width="2092" height="752"></a>
+<button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="site-nav" aria-expanded="false">
+<span></span><span></span><span></span>
+</button>
+<nav id="site-nav" aria-label="Navegação principal">
 <a class="active" href="#inicio" aria-current="location">Início</a>
 <a href="#sobre">Sobre nós</a>
 <a href="#categorias">Concreto</a>
 <a href="#localizacoes">Localizações</a>
 <a href="#contato">Contato</a>
+<a class="nav-cta-mobile" href="#formulario">Solicitar orçamento</a>
 </nav>
 <a class="btn" href="#formulario">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ne"/></svg></a>
 </div>
@@ -308,14 +326,6 @@ nav a:before{inset:0}
 </div>
 </div>
 </section>
-</div>
-<div class="strip reveal">
-<ul class="partners" aria-label="Aplicações do concreto">
-<li>Pisos</li>
-<li>Lajes</li>
-<li>Fundações</li>
-<li>Grandes obras</li>
-</ul>
 </div>
 <section class="section reveal" id="sobre" aria-labelledby="sobre-t">
 <h2 class="sr-only" id="sobre-t">Sobre</h2>
@@ -422,7 +432,7 @@ nav a:before{inset:0}
 <div class="wrap">
 <div class="footgrid">
 <div>
-<a class="brand" href="#inicio"><img class="brandlogo" src="./imagens/gc-mix-logo-footer.webp?v=1" alt="GC MIX" width="417" height="176"></a>
+<a class="brand" href="#inicio"><img class="brandlogo" src="./imagens/Logotipo%20GC%20Mix%20%26%20Pedreira%20Cordeiro.png" alt="GC MIX" width="2092" height="752"></a>
 <p>Concreto usinado dosado em central para pisos, lajes e obras de todos os portes.</p>
 </div>
 <div>
@@ -447,6 +457,16 @@ nav a:before{inset:0}
 </a>
 <script>
 const $=s=>document.querySelector(s);
+
+const menuBtn=$('.menu-toggle'),siteNav=$('#site-nav'),head=$('.head');
+if(menuBtn&&siteNav&&head){
+  const closeMenu=()=>{head.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');menuBtn.setAttribute('aria-label','Abrir menu')};
+  const openMenu=()=>{head.classList.add('menu-open');menuBtn.setAttribute('aria-expanded','true');menuBtn.setAttribute('aria-label','Fechar menu')};
+  menuBtn.addEventListener('click',()=>{head.classList.contains('menu-open')?closeMenu():openMenu()});
+  siteNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&head.classList.contains('menu-open')){closeMenu();menuBtn.focus()}});
+  document.addEventListener('click',e=>{if(head.classList.contains('menu-open')&&!head.contains(e.target))closeMenu()});
+}
 
 $('#cats').onclick=e=>{const c=e.target.closest('[data-cat]');if(!c)return;$('#subject').value='Orçamento: '+c.dataset.cat};
 
